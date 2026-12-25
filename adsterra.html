@@ -5,7 +5,13 @@
 <meta name="robots" content="noindex, nofollow">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Advertisement</title>
-<style>body{margin:0;font-family:system-ui,sans-serif}</style>
+<style>
+html{overflow:hidden}
+body{margin:0;font-family:system-ui,sans-serif}
+/* 2 ads per row, 4 on wide frames: without this, phones stack them in one very tall scrolling column */
+[class$="__bn-container"]{width:50%!important;min-width:0!important;max-width:none!important;flex:0 0 50%!important}
+@media(min-width:500px){[class$="__bn-container"]{width:25%!important;flex-basis:25%!important}}
+</style>
 </head>
 <body>
 <!-- Shown in a frame on buyselltradesxm.com. It lives on this separate address so the
